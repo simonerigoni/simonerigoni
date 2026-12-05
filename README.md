@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm Simone, a data engineer with 9+ years of experience designing and implementing reliable data pipelines.
+I'm Simone, a data engineer with 9+ years of experience designing and implementing reliable data pipelines. Contractor in the Reporting and BI team at [NuvemRx](https://www.nuvemrx.com/) since September 2022.
 
 On my website [simonerigoni.net](https://www.simonerigoni.net), on [Medium](https://medium.com/@simone-rigoni01) and on [Blogspot](https://simonerigoni01.blogspot.com/) I write posts about personal projects, software development, data engineering and data science related topics. 
 
